@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>100 Cores de Cabelo Mais Pedidas — O Catálogo de Referência do Colorista</title>
+<meta name="description" content="O catálogo premium com as 100 cores de cabelo que as clientes mais pedem. Referência visual, composição de pigmentos e orientação técnica para consultar, comparar e recomendar com mais confiança." />
+
+<!-- ===== UTMify (VARIÁVEL: trocar pixelId) ===== -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+<script>
+  window.pixelId = "6a4057414dd4b4ef2ce9f0ac";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&family=Lora:ital,wght@0,500;1,500&display=swap" rel="stylesheet" />
+
+<style>
+/* =========================================================
+   DESIGN TOKENS — paleta luxo (neutros + dourado)
+   ========================================================= */
+:root{
+  /* Cores principais — VARIÁVEL */
+  --primary: hsl(34, 42%, 52%);        /* dourado/champagne */
+  --primary-dark: hsl(34, 40%, 40%);
+  --primary-light: hsl(36, 55%, 88%);
+
+  --secondary: hsl(20, 14%, 22%);      /* espresso / quase-preto editorial */
+  --secondary-light: hsl(20, 10%, 38%);
+  --secondary-dark: hsl(20, 14%, 14%);
+
+  --accent: hsl(34, 60%, 60%);         /* gold accent */
+
+  --bg-creme: hsl(36, 33%, 97%);
+  --bg-soft: hsl(34, 28%, 94%);
+  --text-dark: hsl(22, 14%, 16%);
+  --text-muted: hsl(22, 8%, 42%);
+  --white: #ffffff;
+  --border-color: hsl(34, 20%, 88%);
+
+  --green-buy: #00b35a;
+  --green-buy-dark: #009149;
+
+  --container: 980px;
+  --container-narrow: 800px;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --shadow-subtle: 0 4px 20px rgba(60,45,30,.06);
+  --shadow-medium: 0 12px 40px rgba(60,45,30,.10);
+  --shadow-large: 0 30px 70px rgba(60,45,30,.16);
+
+  --transition: .35s cubic-bezier(.2,.7,.3,1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  color:var(--text-dark);
+  background:var(--white);
+  line-height:1.65;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+h1,h2{font-family:'Playfair Display',serif;font-weight:600;line-height:1.12;letter-spacing:-.01em}
+h3{font-family:'Outfit',sans-serif;font-weight:600}
+.gold{color:var(--primary)}
+.num{font-family:'Outfit',sans-serif;font-weight:700}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 24px}
+.narrow{max-width:var(--container-narrow);margin:0 auto;padding:0 24px}
+section{padding:84px 0}
+
+/* =========================================================
+   FAIXA DECORATIVA (0)
+   ========================================================= */
+.topbar{
+  background:var(--white);
+  color:var(--secondary);
+  border-bottom:1px solid var(--border-color);
+  font-family:'Outfit',sans-serif;
+  font-size:.78rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  padding:11px 0;
+  font-weight:600;
+  overflow:hidden;
+  position:relative;
+}
+.topbar-track{
+  display:flex;width:max-content;
+  animation:topbar-scroll 28s linear infinite;
+  will-change:transform;
+}
+.topbar:hover .topbar-track{animation-play-state:paused}
+.topbar-item{
+  display:inline-flex;align-items:center;gap:14px;
+  padding:0 26px;white-space:nowrap;
+}
+.topbar-item .sep{color:var(--primary);font-size:.7rem}
+.topbar span{color:var(--primary)}
+@keyframes topbar-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .topbar-track{animation:none;justify-content:center;width:100%}
+}
+
+/* =========================================================
+   SECTION HEAD
+   ========================================================= */
+.section-head{text-align:center;max-width:680px;margin:0 auto 54px}
+.section-head .eyebrow{
+  font-family:'Outfit',sans-serif;font-weight:600;
+  letter-spacing:.2em;text-transform:uppercase;font-size:.74rem;
+  color:var(--primary);margin-bottom:14px;display:inline-block;
+}
+.section-head h2{font-size:clamp(1.9rem,4.4vw,3rem);color:var(--secondary)}
+.section-head h2::after{
+  content:"";display:block;width:64px;height:2px;
+  background:linear-gradient(90deg,transparent,var(--primary),transparent);
+  margin:20px auto 0;
+}
+.section-head p{color:var(--text-muted);margin-top:18px;font-size:1.06rem}
+
+/* =========================================================
+   BOTÕES
+   ========================================================= */
+.btn,.btn-vip,.btn-bonus,.btn-ghost{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  font-family:'Outfit',sans-serif;font-weight:600;
+  border:none;cursor:pointer;text-align:center;
+  transition:var(--transition);
+}
+.btn{
+  background:linear-gradient(135deg,var(--green-buy),var(--green-buy-dark));
+  color:var(--white);
+  padding:19px 40px;border-radius:60px;font-size:1.08rem;
+  box-shadow:0 14px 34px rgba(0,179,90,.34);
+  letter-spacing:.01em;
+  animation:pulse 2.6s infinite;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(0,179,90,.45)}
+@keyframes pulse{
+  0%{box-shadow:0 14px 34px rgba(0,179,90,.34)}
+  50%{box-shadow:0 14px 34px rgba(0,179,90,.34),0 0 0 14px rgba(0,179,90,0)}
+  100%{box-shadow:0 14px 34px rgba(0,179,90,.34)}
+}
+.btn-vip{
+  background:linear-gradient(135deg,var(--green-buy),var(--green-buy-dark));
+  color:#fff;width:100%;padding:21px 28px;border-radius:60px;font-size:1.14rem;
+  box-shadow:0 14px 34px rgba(0,179,65,.32);
+}
+.btn-vip:hover{transform:translateY(-3px);box-shadow:0 20px 48px rgba(0,179,65,.45)}
+.btn-bonus{
+  background:var(--secondary);color:var(--primary-light);
+  padding:18px 38px;border-radius:60px;font-size:1.04rem;
+}
+.btn-bonus:hover{transform:translateY(-3px);background:var(--secondary-dark)}
+.btn-ghost{
+  background:transparent;color:var(--secondary);
+  border:1.5px solid var(--border-color);
+  width:100%;padding:17px 24px;border-radius:60px;font-size:1rem;
+}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark)}
+.cta-note{
+  display:block;text-align:center;margin-top:14px;
+  font-size:.86rem;color:var(--text-muted);
+}
+.cta-note b{color:var(--secondary)}
+
+/* =========================================================
+   HERO (1)
+   ========================================================= */
+.hero{
+  background:
+    /* sopro dourado marcante à direita */
+    radial-gradient(900px 560px at 88% -6%, rgba(196,160,110,.28), transparent 62%),
+    /* brilho champagne central, atrás do mockup */
+    radial-gradient(620px 420px at 50% 60%, rgba(226,195,137,.16), transparent 70%),
+    /* base escura — degradê 2c2522 do tom mais forte para o mais fraco */
+    linear-gradient(180deg, #2c2522 0%, #3a322e 100%);
+  padding:64px 0 90px;position:relative;overflow:hidden;
+}
+/* faixa de acento dourado→verde no rodapé do hero (quebra de padrão) */
+.hero::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:4px;
+  background:linear-gradient(90deg,var(--primary),var(--green-buy),var(--primary));
+}
+/* layout vertical centralizado: header → subtítulo → mockup → CTA → estrelas */
+.hero-stack{
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  max-width:880px;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(196,160,110,.4);
+  color:var(--primary-light);font-family:'Outfit',sans-serif;font-weight:600;
+  padding:8px 18px;border-radius:60px;font-size:.82rem;
+  letter-spacing:.04em;backdrop-filter:blur(6px);margin-bottom:26px;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--green-buy);box-shadow:0 0 0 4px rgba(0,179,90,.25)}
+.hero h1{font-size:clamp(2.3rem,5.4vw,3.75rem);color:#fff;max-width:880px}
+.hero h1 .hl{position:relative;color:var(--primary);font-style:italic}
+.hero h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.07em;height:.30em;
+  background:rgba(196,160,110,.28);z-index:-1;border-radius:4px;
+}
+.hero .sub{font-size:1.16rem;color:rgba(255,255,255,.78);margin:24px auto 38px;max-width:620px}
+.hero-cta-row{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:38px}
+.hero-proof{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:30px}
+.hero-proof .stars{color:#ffc83d;font-size:1.15rem;letter-spacing:1px;text-shadow:0 0 12px rgba(255,200,61,.35)}
+.hero-proof span{font-size:.9rem;color:rgba(255,255,255,.62)}
+
+/* Mockup do hero (imagem real do produto) */
+.hero-mock{width:100%;display:flex;justify-content:center}
+.hero-mock img{
+  width:100%;max-width:780px;height:auto;display:block;
+  filter:drop-shadow(0 30px 60px rgba(0,0,0,.45));
+}
+
+/* =========================================================
+   SWATCHES — visual de cor reutilizável (CSS puro)
+   ========================================================= */
+.swatch{aspect-ratio:1/1;border-radius:50%;width:100%}
+/* paletas de cabelo */
+.c-preto{background:linear-gradient(135deg,#2b2620,#0e0c0a)}
+.c-castesc{background:linear-gradient(135deg,#5a4332,#3a2a1e)}
+.c-castnat{background:linear-gradient(135deg,#7a5a3c,#553c28)}
+.c-chocolate{background:linear-gradient(135deg,#6b4a34,#41281a)}
+.c-caramelo{background:linear-gradient(135deg,#b5824f,#8a5a30)}
+.c-mel{background:linear-gradient(135deg,#cda05c,#a06f34)}
+.c-loirescuro{background:linear-gradient(135deg,#caa367,#9c7a44)}
+.c-loiromedio{background:linear-gradient(135deg,#e2c389,#c39e5e)}
+.c-loiroclaro{background:linear-gradient(135deg,#f0dcae,#d9bd83)}
+.c-platinado{background:linear-gradient(135deg,#f3eee0,#d8d2c2)}
+.c-acinz{background:linear-gradient(135deg,#cfc7bd,#a59c92)}
+.c-ruivo{background:linear-gradient(135deg,#c45a2b,#9a3d18)}
+.c-acobre{background:linear-gradient(135deg,#c87a3a,#a4561f)}
+.c-borgonha{background:linear-gradient(135deg,#7e2a36,#4f161f)}
+.c-rose{background:linear-gradient(135deg,#e0a6a0,#c87d80)}
+.c-baby{background:linear-gradient(135deg,#ecd9b3,#cdb083)}
+
+/* =========================================================
+   VITRINE DE DESEJO (2)
+   ========================================================= */
+.vitrine{background:linear-gradient(180deg,var(--white),var(--bg-creme))}
+/* coluna única de páginas reais do catálogo */
+.pages-col{
+  display:flex;flex-direction:column;gap:64px;
+  max-width:760px;margin:0 auto;
+}
+.page-item{text-align:center}
+.page-item .page-shot{
+  border:1px solid var(--border-color);
+  border-radius:var(--radius-lg);overflow:hidden;
+  box-shadow:var(--shadow-medium);background:var(--white);
+  transition:var(--transition);
+}
+.page-item:hover .page-shot{transform:translateY(-6px);box-shadow:var(--shadow-large);border-color:var(--primary-light)}
+.page-item .page-shot img{width:100%;height:auto;display:block}
+.page-item h3{
+  font-family:'Playfair Display',serif;font-weight:600;
+  font-size:clamp(1.4rem,3.2vw,1.9rem);color:var(--secondary);
+  margin-top:26px;
+}
+.page-item .page-sub{
+  font-size:1.02rem;color:var(--text-muted);
+  margin-top:8px;max-width:540px;margin-left:auto;margin-right:auto;
+}
+.page-item .code{
+  display:inline-block;font-family:'Outfit',sans-serif;font-size:.72rem;
+  letter-spacing:.16em;color:var(--primary);text-transform:uppercase;
+  margin-top:12px;font-weight:700;
+}
+.faixa-dif{
+  margin-top:46px;text-align:center;background:var(--secondary-dark);
+  color:var(--primary-light);border-radius:var(--radius-lg);
+  padding:30px 28px;font-size:1.12rem;
+}
+.faixa-dif strong{color:var(--primary);font-family:'Outfit',sans-serif;font-weight:700}
+
+/* indicador de "continue rolando" — setas animadas */
+.scroll-cue{
+  margin-top:38px;display:flex;flex-direction:column;align-items:center;gap:14px;
+  text-decoration:none;
+}
+.scroll-cue .cue-label{
+  font-family:'Outfit',sans-serif;font-weight:600;font-size:.74rem;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--text-muted);
+  transition:var(--transition);
+}
+.scroll-cue:hover .cue-label{color:var(--primary-dark)}
+.scroll-chevrons{display:flex;flex-direction:column;align-items:center;gap:-4px;height:42px}
+.scroll-chevrons span{
+  display:block;width:18px;height:18px;
+  border-right:3px solid var(--primary);border-bottom:3px solid var(--primary);
+  transform:rotate(45deg);border-radius:2px;
+  margin-top:-9px;opacity:0;
+  animation:chevron-fall 1.8s cubic-bezier(.5,0,.5,1) infinite;
+}
+.scroll-chevrons span:nth-child(1){animation-delay:0s}
+.scroll-chevrons span:nth-child(2){animation-delay:.22s}
+.scroll-chevrons span:nth-child(3){animation-delay:.44s}
+@keyframes chevron-fall{
+  0%{opacity:0;transform:translateY(-8px) rotate(45deg)}
+  40%{opacity:1}
+  80%{opacity:0;transform:translateY(8px) rotate(45deg)}
+  100%{opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .scroll-chevrons span{animation:none;opacity:.7}
+}
+
+/* =========================================================
+   COMPARATIVO (3)
+   ========================================================= */
+/* fundo de destaque — espresso escuro com brilho dourado */
+.compare{
+  background:
+    radial-gradient(900px 460px at 50% -8%, rgba(196,160,110,.20), transparent 62%),
+    linear-gradient(180deg, var(--secondary-dark), var(--secondary));
+  position:relative;
+}
+/* títulos em destaque sobre o fundo escuro */
+.compare .section-head .eyebrow{color:var(--accent)}
+.compare .section-head h2{color:#fff}
+.compare .section-head h2 em{color:var(--primary);font-style:italic}
+.compare .section-head p{color:rgba(255,255,255,.72)}
+
+.compare-grid{
+  display:grid;grid-template-columns:1fr 1.08fr;gap:26px;
+  max-width:900px;margin:0 auto;align-items:center;
+}
+/* etiqueta "ANTES / DEPOIS" no topo de cada coluna */
+.compare-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'Outfit',sans-serif;font-weight:700;font-size:.72rem;
+  letter-spacing:.16em;text-transform:uppercase;
+  padding:7px 16px;border-radius:60px;margin-bottom:16px;
+}
+.compare-tag.t-bad{background:rgba(201,106,94,.16);color:#e89489;border:1px solid rgba(201,106,94,.4)}
+.compare-tag.t-good{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 22px rgba(165,120,60,.4)}
+
+.compare-col{background:var(--white);border-radius:var(--radius-lg);padding:34px 30px;box-shadow:var(--shadow-subtle)}
+/* card "antes" — recuado, dessaturado */
+.compare-col.bad{
+  border-top:4px solid #c96a5e;opacity:.92;transform:scale(.97);
+  filter:saturate(.85);
+}
+/* card "depois" — destacado: elevado, maior, com glow dourado */
+.compare-col.good{
+  border:2px solid var(--primary);position:relative;transform:scale(1.04);
+  background:linear-gradient(180deg,var(--white),var(--bg-creme));
+  box-shadow:
+    0 0 0 6px rgba(196,160,110,.16),
+    0 30px 70px rgba(0,0,0,.45);
+}
+.compare-col h3{font-size:1.34rem;color:var(--secondary);margin-bottom:4px;font-family:'Playfair Display',serif;font-weight:600}
+.compare-col.good h3{color:var(--primary-dark);font-size:1.46rem}
+.compare-col .csub{font-size:.86rem;color:var(--text-muted);margin-bottom:22px}
+.compare-col .selo{
+  position:absolute;top:-14px;right:24px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+  font-family:'Outfit',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.1em;
+  padding:7px 16px;border-radius:60px;text-transform:uppercase;
+  box-shadow:0 10px 24px rgba(165,120,60,.45);
+}
+.clist{list-style:none;display:flex;flex-direction:column;gap:14px}
+.clist li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+.clist .ic{flex-shrink:0;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:#fff}
+.bad .ic{background:#c96a5e}
+.good .ic{background:var(--primary)}
+.good .clist li{color:var(--text-dark);font-weight:500}
+
+/* =========================================================
+   VEJA POR DENTRO (4) — flipbook
+   ========================================================= */
+.inside{background:linear-gradient(180deg,var(--bg-creme),var(--white))}
+
+/* ===== FRAME DO EBOOK (flipbook Heyzine) — destaque ===== */
+.ebook-frame{
+  max-width:840px;margin:0 auto 56px;position:relative;
+  background:linear-gradient(135deg,var(--secondary-dark),var(--secondary));
+  border-radius:24px;padding:20px;
+  box-shadow:
+    0 0 0 6px rgba(196,160,110,.14),
+    var(--shadow-large);
+}
+.ebook-frame::before{
+  content:"✦ Folheie o catálogo";
+  position:absolute;top:-15px;left:50%;transform:translateX(-50%);
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+  font-family:'Outfit',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.12em;
+  text-transform:uppercase;padding:8px 22px;border-radius:60px;white-space:nowrap;
+  box-shadow:var(--shadow-medium);
+}
+.ebook-frame .fp-iframe{
+  display:block;width:100%;height:594px;border:none;border-radius:12px;background:#fff;
+}
+.ebook-hint{
+  text-align:center;margin:-36px auto 56px;font-size:.86rem;color:var(--text-muted);
+}
+.ebook-hint b{color:var(--secondary)}
+
+/* ===== 3 FAIXAS DE CARROSSEL (marquee) — prévias do material ===== */
+.previews{margin-bottom:50px;display:flex;flex-direction:column;gap:20px}
+.preview-row{
+  overflow:hidden;width:100%;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
+.preview-track{
+  display:flex;gap:20px;width:max-content;
+  will-change:transform;
+}
+.preview-row.dir-left  .preview-track{animation:marquee-left  44s linear infinite}
+.preview-row.dir-right .preview-track{animation:marquee-right 44s linear infinite}
+.preview-row:hover .preview-track{animation-play-state:paused}
+.preview-track .shot{
+  flex:0 0 auto;width:180px;border-radius:14px;overflow:hidden;
+  border:1px solid var(--border-color);box-shadow:var(--shadow-subtle);
+  background:var(--white);transition:transform .3s ease,box-shadow .3s ease;
+}
+.preview-track .shot:hover{transform:translateY(-5px);box-shadow:var(--shadow-medium)}
+.preview-track .shot img{width:100%;height:auto;display:block}
+/* a faixa é duplicada (2x o conteúdo) → desloca metade pra loop infinito */
+@keyframes marquee-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes marquee-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){
+  .preview-track{animation:none !important}
+}
+
+.inside-cta{text-align:center;background:var(--secondary-dark);border-radius:var(--radius-lg);padding:44px 30px;color:#fff}
+.inside-cta h3{font-family:'Playfair Display',serif;font-weight:600;font-size:1.55rem;color:#fff;margin-bottom:8px}
+.inside-cta h3 strong{color:var(--primary)}
+.inside-cta p{color:rgba(255,255,255,.7);margin-bottom:26px}
+
+/* =========================================================
+   PRA QUEM É (5)
+   ========================================================= */
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.who-card{background:var(--white);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:38px 30px;text-align:center;box-shadow:var(--shadow-subtle);transition:var(--transition)}
+.who-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-medium)}
+.who-card .wi{width:64px;height:64px;border-radius:50%;background:var(--primary-light);display:grid;place-items:center;font-size:1.7rem;margin:0 auto 20px}
+.who-card h3{font-size:1.18rem;color:var(--secondary);margin-bottom:10px}
+.who-card p{font-size:.95rem;color:var(--text-muted)}
+
+/* =========================================================
+   BÔNUS (6)
+   ========================================================= */
+.bonus{background:var(--bg-creme)}
+.bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:42px}
+.bonus-card{background:var(--white);border:1px solid var(--border-color);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-subtle);transition:var(--transition);display:flex;flex-direction:column}
+.bonus-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-medium)}
+.bonus-thumb{display:flex;align-items:center;justify-content:center;padding:22px 22px 0;font-size:2.4rem}
+.bonus-thumb img{width:100%;height:auto;display:block;object-fit:contain;filter:drop-shadow(0 14px 26px rgba(60,45,30,.22))}
+.bonus-body{padding:26px 24px;flex:1;display:flex;flex-direction:column}
+.bonus-tag{font-family:'Outfit',sans-serif;font-size:.68rem;letter-spacing:.16em;color:var(--primary);text-transform:uppercase;font-weight:700;margin-bottom:8px}
+.bonus-body h3{font-family:'Lora',serif;font-style:italic;font-weight:500;font-size:1.22rem;color:var(--secondary);margin-bottom:9px}
+.bonus-body p{font-size:.9rem;color:var(--text-muted);flex:1}
+.bonus-price{margin-top:16px;padding-top:16px;border-top:1px dashed var(--border-color);display:flex;justify-content:space-between;align-items:center}
+.bonus-price s{color:var(--text-muted);font-size:.9rem}
+.bonus-price b{font-family:'Outfit',sans-serif;color:var(--green-buy);font-weight:700;font-size:.82rem;letter-spacing:.04em}
+.bonus-sum{text-align:center;font-size:1.18rem;color:var(--secondary)}
+.bonus-sum s{color:#c96a5e}
+.bonus-sum strong{color:var(--primary)}
+.bonus-cta{text-align:center;margin-top:30px}
+
+/* =========================================================
+   DEPOIMENTOS (7)
+   ========================================================= */
+.depo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.depo-card{
+  background:var(--white);border:1px solid var(--border-color);
+  border-radius:var(--radius-lg);padding:36px 28px 32px;
+  box-shadow:var(--shadow-subtle);text-align:center;
+  display:flex;flex-direction:column;align-items:center;
+  transition:var(--transition);
+}
+.depo-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-medium)}
+/* avatar circular no topo */
+.depo-avatar{
+  width:84px;height:84px;border-radius:50%;overflow:hidden;
+  margin-bottom:16px;box-shadow:0 0 0 4px var(--bg-soft),0 8px 18px rgba(60,45,30,.16);
+}
+.depo-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.depo-meta b{font-size:1.02rem;color:var(--secondary);display:block;font-family:'Outfit',sans-serif}
+.depo-meta .loc{font-size:.82rem;color:var(--text-muted);margin-top:2px}
+.depo-verif{color:var(--green-buy);font-weight:700}
+.depo-stars{color:#ffc83d;letter-spacing:2px;margin:14px 0 16px;font-size:1.05rem}
+.depo-card p{font-size:.96rem;color:var(--text-dark);line-height:1.6;margin:0}
+/* trecho destacado no depoimento */
+.depo-card p strong{
+  color:var(--secondary);font-weight:700;
+  background:linear-gradient(180deg,transparent 58%,var(--primary-light) 58%);
+  padding:0 2px;border-radius:2px;
+}
+
+/* =========================================================
+   OFERTA (8)
+   ========================================================= */
+/* fundo marrom de destaque (mesmo das demais seções escuras) */
+.offer{
+  background:
+    radial-gradient(900px 460px at 50% -8%, rgba(196,160,110,.18), transparent 62%),
+    linear-gradient(180deg, var(--secondary-dark), var(--secondary));
+}
+.offer .section-head .eyebrow{color:var(--accent)}
+.offer .section-head h2{color:#fff}
+.offer .section-head p{color:rgba(255,255,255,.72)}
+.offer-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;align-items:stretch;max-width:920px;margin:0 auto}
+.plan{border-radius:var(--radius-lg);padding:36px 32px;display:flex;flex-direction:column}
+/* plano básico — âncora, translúcido sobre o marrom */
+.plan.basic{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(6px);
+}
+.plan.basic h3{color:#fff}
+.plan.basic .psub{color:rgba(255,255,255,.6)}
+.plan.basic .price .now{color:#fff}
+.plan.basic ul li{color:rgba(255,255,255,.85)}
+.plan.basic ul li.no{color:rgba(255,255,255,.42)}
+/* botão do plano básico — visível sobre o fundo marrom */
+.plan.basic .btn-ghost{
+  background:rgba(255,255,255,.1);color:#fff;
+  border:1.5px solid rgba(255,255,255,.45);
+}
+.plan.basic .btn-ghost:hover{
+  background:var(--white);color:var(--secondary);border-color:var(--white);
+}
+/* plano completo — card branco em destaque */
+.plan.vip{
+  border:2px solid var(--primary);box-shadow:var(--shadow-large);position:relative;
+  background:var(--white);
+}
+/* título, subtítulo e preço centralizados no plano completo */
+.plan.vip h3,
+.plan.vip .psub{text-align:center}
+.plan.vip .price{text-align:center}
+.plan.vip .price .now{justify-content:center}
+/* preço maior no plano completo */
+.plan.vip .price .from{font-size:1.08rem}
+.plan.vip .price .now{font-size:3.6rem}
+.plan.vip .price .now small{font-size:1.5rem}
+.plan-tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;font-family:'Outfit',sans-serif;font-weight:700;font-size:.74rem;letter-spacing:.12em;padding:8px 22px;border-radius:60px;text-transform:uppercase;white-space:nowrap;box-shadow:var(--shadow-medium)}
+.plan h3{font-family:'Playfair Display',serif;font-weight:600;font-size:1.5rem;color:var(--secondary);margin-bottom:4px}
+.plan .psub{font-size:.88rem;color:var(--text-muted);margin-bottom:22px}
+.plan .price{margin-bottom:22px}
+.plan .price .from{font-size:.92rem;color:var(--text-muted)}
+.plan .price .from s{color:#c96a5e}
+.plan .price .now{font-family:'Outfit',sans-serif;font-weight:700;color:var(--secondary);font-size:2.6rem;line-height:1;display:flex;align-items:baseline;gap:6px;margin-top:4px}
+.plan .price .now small{font-size:1.1rem;font-weight:600;opacity:.7}
+.plan .price .vip-now{color:var(--primary-dark)}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:13px;margin-bottom:26px;flex:1}
+.plan ul li{display:flex;gap:11px;align-items:flex-start;font-size:.94rem}
+.plan ul li .ic{flex-shrink:0;width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;color:#fff;margin-top:2px}
+.plan ul li.yes .ic{background:var(--green-buy)}
+.plan ul li.no{color:var(--text-muted)}
+.plan ul li.no .ic{background:#c5bdb3}
+.vip-pack{display:flex;align-items:center;justify-content:center;margin-bottom:22px;background:none}
+.vip-pack img{width:100%;max-width:360px;height:auto;display:block;filter:drop-shadow(0 18px 34px rgba(60,45,30,.28))}
+.offer-secure{text-align:center;margin-top:14px;font-size:.84rem;color:var(--text-muted)}
+.offer-secure b{color:var(--secondary)}
+
+/* =========================================================
+   GARANTIA (9)
+   ========================================================= */
+.guarantee{background:var(--secondary-dark);color:#fff}
+.guarantee .narrow{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.seal{
+  width:140px;height:140px;border-radius:50%;flex-shrink:0;
+  background:radial-gradient(circle at 50% 35%,var(--primary),var(--primary-dark));
+  display:grid;place-items:center;text-align:center;color:#fff;
+  box-shadow:0 0 0 8px rgba(196,160,110,.18),var(--shadow-large);
+  font-family:'Outfit',sans-serif;
+}
+.seal .d{font-size:2.8rem;font-weight:700;line-height:1}
+.seal .t{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase}
+.guarantee h2{color:#fff;font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:14px}
+.guarantee p{color:rgba(255,255,255,.78);font-size:1.06rem}
+.guarantee p strong{color:var(--primary)}
+
+/* =========================================================
+   FAQ (10)
+   ========================================================= */
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq-item{background:var(--white);border:1px solid var(--border-color);border-radius:var(--radius-md);overflow:hidden;transition:var(--transition)}
+.faq-item[open]{box-shadow:var(--shadow-subtle);border-color:var(--primary-light)}
+.faq-item summary{
+  cursor:pointer;list-style:none;padding:22px 26px;font-family:'Outfit',sans-serif;
+  font-weight:600;color:var(--secondary);font-size:1.04rem;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .plus{color:var(--primary);font-size:1.4rem;transition:var(--transition);flex-shrink:0}
+.faq-item[open] summary .plus{transform:rotate(45deg)}
+.faq-item .ans{padding:0 26px 24px;color:var(--text-muted);font-size:.97rem}
+
+/* =========================================================
+   CTA FINAL (11)
+   ========================================================= */
+.final-cta{background:linear-gradient(180deg,var(--white),var(--bg-creme));text-align:center}
+.final-cta h2{font-size:clamp(2rem,5vw,3.2rem);color:var(--secondary);max-width:680px;margin:0 auto 16px}
+.final-cta h2 .gold{font-style:italic}
+.urgency{display:inline-flex;align-items:center;gap:9px;background:var(--primary-light);color:var(--primary-dark);font-family:'Outfit',sans-serif;font-weight:600;padding:9px 20px;border-radius:60px;font-size:.88rem;margin-bottom:30px}
+.urgency .pulse{width:8px;height:8px;border-radius:50%;background:var(--primary);animation:blink 1.4s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* =========================================================
+   FOOTER (12)
+   ========================================================= */
+footer{background:var(--secondary-dark);color:rgba(255,255,255,.6);padding:56px 0 40px;text-align:center}
+footer .logo{font-family:'Playfair Display',serif;color:#fff;font-size:1.3rem;margin-bottom:10px;font-weight:600}
+footer .logo b{color:var(--primary)}
+footer .disclaimer{max-width:680px;margin:18px auto 0;font-size:.78rem;line-height:1.6;color:rgba(255,255,255,.4)}
+footer .copy{margin-top:22px;font-size:.8rem;color:rgba(255,255,255,.5)}
+
+/* =========================================================
+   MODAL DOWNSELL
+   ========================================================= */
+.downsell-overlay{
+  position:fixed;inset:0;background:rgba(20,14,8,.66);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;padding:24px;z-index:999;
+}
+.downsell-overlay.open{display:flex}
+.downsell-modal{
+  background:var(--white);border-radius:var(--radius-lg);max-width:460px;width:100%;
+  padding:40px 34px;text-align:center;box-shadow:var(--shadow-large);position:relative;
+  animation:popin .35s cubic-bezier(.2,.8,.3,1);
+}
+@keyframes popin{from{transform:scale(.92) translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.downsell-close{position:absolute;top:16px;right:18px;background:none;border:none;font-size:1.5rem;color:var(--text-muted);cursor:pointer;line-height:1}
+.downsell-modal .dm-tag{font-family:'Outfit',sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);font-size:.74rem;margin-bottom:12px}
+.downsell-modal h3{font-family:'Playfair Display',serif;font-weight:600;font-size:1.6rem;color:var(--secondary);margin-bottom:12px}
+.downsell-modal p{color:var(--text-muted);font-size:.96rem;margin-bottom:14px}
+.downsell-modal .dm-price{font-family:'Outfit',sans-serif;font-weight:700;font-size:2.2rem;color:var(--primary-dark);margin:6px 0 24px}
+.downsell-modal .dm-price s{font-size:1rem;color:var(--text-muted);font-weight:500;margin-right:8px}
+.downsell-modal .dm-pack{margin-bottom:18px;display:flex;justify-content:center}
+.downsell-modal .dm-pack img{width:100%;max-width:300px;height:auto;display:block;filter:drop-shadow(0 14px 26px rgba(60,45,30,.26))}
+.downsell-refuse{display:block;margin-top:16px;font-size:.84rem;color:var(--text-muted);text-decoration:underline}
+
+/* =========================================================
+   SCROLL REVEAL
+   ========================================================= */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn{animation:none}
+}
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+@media (max-width:860px){
+  .offer-grid{grid-template-columns:1fr;max-width:480px}
+  .depo-grid{grid-template-columns:repeat(2,1fr)}
+  .guarantee .narrow{grid-template-columns:1fr;text-align:center;gap:28px;justify-items:center}
+}
+@media (max-width:768px){
+  .compare-grid{grid-template-columns:1fr;gap:32px}
+  /* no mobile, remove a escala pra não estourar a largura */
+  .compare-col.bad,.compare-col.good{transform:none}
+  .anatomy,.who-grid,.bonus-grid,.depo-grid{grid-template-columns:1fr}
+  .fp-body{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  section{padding:60px 0}
+  .hero h1{font-size:2.2rem}
+  /* estrelas acima do texto, empilhadas e centralizadas */
+  .hero-proof{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 0. FAIXA DECORATIVA ===== -->
+<div class="topbar">
+  <div class="topbar-track" aria-hidden="true">
+    <!-- metade 1 -->
+    <span class="topbar-item">Catálogo Profissional <span class="sep">✦</span> <span>100 Cores</span> <span class="sep">✦</span> Referência de Coloração</span>
+    <span class="topbar-item">Acesso Digital Imediato <span class="sep">✦</span> <span>Garantia de 7 dias</span> <span class="sep">✦</span> Para Cabeleireiras &amp; Coloristas</span>
+    <span class="topbar-item">Composição de Pigmentos <span class="sep">✦</span> <span>Base · Reflexo · Aplicação</span> <span class="sep">✦</span> Consulta Profissional</span>
+    <!-- metade 2 (idêntica, para o loop infinito) -->
+    <span class="topbar-item">Catálogo Profissional <span class="sep">✦</span> <span>100 Cores</span> <span class="sep">✦</span> Referência de Coloração</span>
+    <span class="topbar-item">Acesso Digital Imediato <span class="sep">✦</span> <span>Garantia de 7 dias</span> <span class="sep">✦</span> Para Cabeleireiras &amp; Coloristas</span>
+    <span class="topbar-item">Composição de Pigmentos <span class="sep">✦</span> <span>Base · Reflexo · Aplicação</span> <span class="sep">✦</span> Consulta Profissional</span>
+  </div>
+</div>
+
+<!-- ===== 1. HERO ===== -->
+<header class="hero">
+  <div class="container hero-stack">
+    <span class="badge reveal in"><span class="dot"></span> Edição Profissional · 100 tonalidades catalogadas</span>
+    <h1 class="reveal in">As <span class="hl">100 cores</span> que suas clientes mais pedem — em um único catálogo profissional</h1>
+    <p class="sub reveal in delay-1">Referência visual de alto padrão com composição de pigmentos, base, reflexo e indicação de aplicação. Tudo organizado pra você consultar, comparar e recomendar com mais segurança.</p>
+
+    <div class="hero-mock reveal in delay-2">
+      <img src="assets/hero-mockup.png" alt="Catálogo das 100 Cores Mais Pedidas — versão notebook, celular, livro impresso e páginas" loading="eager" />
+    </div>
+
+    <div class="hero-cta-row reveal in delay-2">
+      <a href="#comprar" class="btn">Quero o catálogo completo ➔</a>
+    </div>
+
+    <div class="hero-proof reveal in delay-3">
+      <span class="stars">★★★★★</span>
+      <span>Usado por coloristas e salões em todo o Brasil</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 2. VITRINE DE DESEJO ===== -->
+<section class="vitrine">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">A biblioteca de cores</span>
+      <h2>Do preto azulado ao platinado: as tonalidades que dominam o salão</h2>
+      <p>Estas são <strong>páginas reais do catálogo</strong> — cada cor com foto, paleta, composição de pigmentos e fórmula. Veja uma amostra das <strong>100</strong> que você recebe.</p>
+    </div>
+
+    <div class="pages-col">
+      <div class="page-item reveal">
+        <div class="page-shot">
+          <img src="assets/secao2/9.png" alt="Página do catálogo — Marrom Cappuccino" loading="lazy" />
+        </div>
+        <h3>Marrom Cappuccino</h3>
+        <p class="page-sub">Tom médio com reflexos quentes dourados e caramelo — natural, sofisticado e cheio de luminosidade.</p>
+        <div class="code">Cód. MC-02</div>
+      </div>
+
+      <div class="page-item reveal">
+        <div class="page-shot">
+          <img src="assets/secao2/11.png" alt="Página do catálogo — Marrom Espresso" loading="lazy" />
+        </div>
+        <h3>Marrom Espresso</h3>
+        <p class="page-sub">Marrom profundo com subtom frio-amarronzado e brilho espelhado, para quem busca refinamento.</p>
+        <div class="code">Cód. ME-04</div>
+      </div>
+
+      <div class="page-item reveal">
+        <div class="page-shot">
+          <img src="assets/secao2/36.png" alt="Página do catálogo — Loiro Manteiga" loading="lazy" />
+        </div>
+        <h3>Loiro Manteiga</h3>
+        <p class="page-sub">Loiro quente e cremoso, com reflexos dourados suaves e acabamento sedoso e radiante.</p>
+        <div class="code">Cód. LM-03</div>
+      </div>
+
+      <div class="page-item reveal">
+        <div class="page-shot">
+          <img src="assets/secao2/35.png" alt="Página do catálogo — Loiro Pérola" loading="lazy" />
+        </div>
+        <h3>Loiro Pérola</h3>
+        <p class="page-sub">Loiro claro e frio com reflexos perolados — elegante, moderno e com efeito nacarado sem amarelar.</p>
+        <div class="code">Cód. LP-20</div>
+      </div>
+
+      <div class="page-item reveal">
+        <div class="page-shot">
+          <img src="assets/secao2/48.png" alt="Página do catálogo — Loiro Off White" loading="lazy" />
+        </div>
+        <h3>Loiro Off White</h3>
+        <p class="page-sub">O tom mais claro da paleta neutra: branco-gelo, cristalino e de extremo brilho.</p>
+        <div class="code">Cód. LOW-015</div>
+      </div>
+    </div>
+
+    <div class="faixa-dif reveal">
+      Essa é só a prévia. No catálogo completo são <strong>100 cores</strong>, cada uma com ficha técnica de base, reflexo e aplicação.
+    </div>
+
+    <a href="#comparativo" class="scroll-cue reveal" aria-label="Continue rolando">
+      <span class="cue-label">Continue e veja a diferença</span>
+      <span class="scroll-chevrons" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ===== 3. COMPARATIVO ===== -->
+<section class="compare" id="comparativo">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Por que faz diferença</span>
+      <h2>A consulta no <em>"achismo"</em> vs. a consulta com <em>referência</em></h2>
+      <p>O que separa um resultado imprevisível de uma cliente que confia em você.</p>
+    </div>
+
+    <div class="compare-grid">
+      <div class="compare-col bad reveal">
+        <span class="compare-tag t-bad">✕ Antes</span>
+        <h3>Sem um catálogo de referência</h3>
+        <p class="csub">O dia a dia que trava a sua agenda</p>
+        <ul class="clist">
+          <li><span class="ic">✕</span> Cliente mostra foto vaga e some a comunicação</li>
+          <li><span class="ic">✕</span> Insegurança na hora de fechar a formulação</li>
+          <li><span class="ic">✕</span> Resultado sai diferente do combinado</li>
+          <li><span class="ic">✕</span> Retrabalho e correção que custam caro</li>
+          <li><span class="ic">✕</span> Consultoria que passa amadora</li>
+        </ul>
+      </div>
+      <div class="compare-col good reveal delay-1">
+        <span class="selo">★ Com o catálogo</span>
+        <span class="compare-tag t-good">✓ Depois</span>
+        <h3>100 Cores de Cabelo</h3>
+        <p class="csub">A consulta profissional que fideliza</p>
+        <ul class="clist">
+          <li><span class="ic">✓</span> A cliente aponta o tom exato na tela</li>
+          <li><span class="ic">✓</span> Você fecha a formulação com clareza</li>
+          <li><span class="ic">✓</span> Resultado alinhado à expectativa real</li>
+          <li><span class="ic">✓</span> Menos correção, mais previsibilidade</li>
+          <li><span class="ic">✓</span> Atendimento que transmite autoridade</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. VEJA POR DENTRO ===== -->
+<section class="inside">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Veja por dentro</span>
+      <h2>Como é cada página do catálogo</h2>
+      <p>Folheie alguns exemplos e veja o nível de detalhe técnico de cada tonalidade.</p>
+    </div>
+
+    <div class="ebook-frame reveal">
+      <iframe allowfullscreen="allowfullscreen" allow="clipboard-write" scrolling="no" class="fp-iframe" src="https://heyzine.com/flip-book/39d104f7b1.html" loading="lazy" title="Folheie o catálogo 100 Cores de Cabelo"></iframe>
+    </div>
+    <p class="ebook-hint reveal">👆 <b>Arraste</b> ou clique nos cantos para folhear as páginas de verdade.</p>
+
+    <!-- 3 faixas de prévias rolando em direções alternadas -->
+    <div class="previews reveal">
+      <!-- Faixa 1 → esquerda -->
+      <div class="preview-row dir-left">
+        <div class="preview-track">
+          <div class="shot"><img src="assets/carrossel/15.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/16.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/17.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/28.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/29.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <!-- duplicata para loop infinito -->
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/15.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/16.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/17.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/28.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/29.png" alt="" loading="lazy" /></div>
+        </div>
+      </div>
+
+      <!-- Faixa 2 → direita -->
+      <div class="preview-row dir-right">
+        <div class="preview-track">
+          <div class="shot"><img src="assets/carrossel/30.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/36.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/37.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/38.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <!-- duplicata para loop infinito -->
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/30.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/36.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/37.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/38.png" alt="" loading="lazy" /></div>
+        </div>
+      </div>
+
+      <!-- Faixa 3 → esquerda -->
+      <div class="preview-row dir-left">
+        <div class="preview-track">
+          <div class="shot"><img src="assets/carrossel/42.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/43.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/44.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <div class="shot"><img src="assets/carrossel/48.png" alt="Prévia do catálogo" loading="lazy" /></div>
+          <!-- duplicata para loop infinito -->
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/42.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/43.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/44.png" alt="" loading="lazy" /></div>
+          <div class="shot" aria-hidden="true"><img src="assets/carrossel/48.png" alt="" loading="lazy" /></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="inside-cta reveal">
+      <h3>São <strong>100 fichas como essas</strong>, prontas pra usar na sua próxima consulta</h3>
+      <p>Tudo organizado por tom, com referência visual e dados técnicos.</p>
+      <a href="#comprar" class="btn">Quero ter as 100 cores ➔</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. PRA QUEM É ===== -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Feito pra você</span>
+      <h2>Uma referência pensada para quem vive a coloração</h2>
+    </div>
+    <div class="who-grid">
+      <div class="who-card reveal">
+        <div class="wi">✂️</div>
+        <h3>Cabeleireiras &amp; coloristas</h3>
+        <p>Que querem conduzir a consulta com segurança e entregar um resultado mais previsível.</p>
+      </div>
+      <div class="who-card reveal delay-1">
+        <div class="wi">💼</div>
+        <h3>Donas de salão</h3>
+        <p>Que querem elevar o padrão do atendimento e padronizar a consultoria de cor da equipe.</p>
+      </div>
+      <div class="who-card reveal delay-2">
+        <div class="wi">🌟</div>
+        <h3>Profissionais em evolução</h3>
+        <p>Que buscam uma biblioteca de referência pra estudar tons, comparar e ganhar repertório.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. BÔNUS ===== -->
+<section class="bonus">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Brindes exclusivos</span>
+      <h2>3 bônus que acompanham o catálogo</h2>
+      <p>Inclusos na edição completa — sem custo adicional.</p>
+    </div>
+
+    <div class="bonus-grid">
+      <div class="bonus-card reveal">
+        <div class="bonus-thumb"><img src="assets/bonus/2.png" alt="Tabela Profissional de Fundo de Clareamento" loading="lazy" /></div>
+        <div class="bonus-body">
+          <div class="bonus-tag">Bônus 01</div>
+          <h3>Tabela Profissional de Fundo de Clareamento</h3>
+          <p>Tabela A5 pronta para imprimir e plastificar, com a escala completa de níveis e fundos de clareamento para consultar rapidamente durante qualquer procedimento de coloração.</p>
+          <div class="bonus-price"><s>R$ 47</s><b>VAI SAIR DE GRAÇA</b></div>
+        </div>
+      </div>
+      <div class="bonus-card reveal delay-1">
+        <div class="bonus-thumb"><img src="assets/bonus/3.png" alt="Kit de Fidelização para Salões" loading="lazy" /></div>
+        <div class="bonus-body">
+          <div class="bonus-tag">Bônus 02</div>
+          <h3>Kit de Fidelização para Salões</h3>
+          <p>15 modelos editáveis de cartões de fidelidade, vouchers e cartões de retorno para aumentar a recorrência das clientes e fortalecer a imagem profissional do seu salão.</p>
+          <div class="bonus-price"><s>R$ 67</s><b>VAI SAIR DE GRAÇA</b></div>
+        </div>
+      </div>
+      <div class="bonus-card reveal delay-2">
+        <div class="bonus-thumb"><img src="assets/bonus/4.png" alt="Tabela de Neutralização de Cores" loading="lazy" /></div>
+        <div class="bonus-body">
+          <div class="bonus-tag">Bônus 03</div>
+          <h3>Tabela de Neutralização de Cores</h3>
+          <p>Tabela A5 pronta para imprimir e plastificar com a estrela cromática e as combinações de neutralização para consultar rapidamente durante o atendimento.</p>
+          <div class="bonus-price"><s>R$ 57</s><b>VAI SAIR DE GRAÇA</b></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="bonus-sum reveal">Só os bônus valem <s>R$ 143</s> — e hoje vão <strong>de graça com o catálogo</strong>.</p>
+    <div class="bonus-cta reveal">
+      <a href="#comprar" class="btn-bonus">Quero o catálogo + bônus ➔</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. DEPOIMENTOS ===== -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Quem já usa</span>
+      <h2>O que dizem as profissionais</h2>
+      <p>Cabeleireiras e coloristas que passaram a consultar a cor e a composição das tintas direto no catálogo.</p>
+    </div>
+    <div class="depo-grid">
+      <div class="depo-card reveal">
+        <div class="depo-avatar"><img src="assets/depoimentos/p2.jpg" alt="Foto de Patrícia Nogueira" loading="lazy" /></div>
+        <div class="depo-meta">
+          <b>Patrícia Nogueira</b>
+          <div class="loc"><span class="depo-verif">✓ Verificado</span> · São Paulo/SP</div>
+        </div>
+        <div class="depo-stars">★★★★★</div>
+        <p>"Gostei muito do catálogo, ele tem a cor e a <strong>composição das tintas</strong> pra chegar nela. Antes eu ficava no achismo na hora de formular, agora é só consultar. Está me ajudando demais no dia a dia."</p>
+      </div>
+
+      <div class="depo-card reveal delay-1">
+        <div class="depo-avatar"><img src="assets/depoimentos/p3.jpg" alt="Foto de Sandra Ribeiro" loading="lazy" /></div>
+        <div class="depo-meta">
+          <b>Sandra Ribeiro</b>
+          <div class="loc"><span class="depo-verif">✓ Verificado</span> · Campinas/SP</div>
+        </div>
+        <div class="depo-stars">★★★★★</div>
+        <p>"Trabalho com coloração há anos e mesmo assim virou minha consulta de cada dia. <strong>A base e o reflexo de cada tom já vêm prontos</strong>, só adapto pra marca que uso. Pareu de dar errado."</p>
+      </div>
+
+      <div class="depo-card reveal delay-2">
+        <div class="depo-avatar"><img src="assets/depoimentos/p5.jpg" alt="Foto de Aline Costa" loading="lazy" /></div>
+        <div class="depo-meta">
+          <b>Aline Costa</b>
+          <div class="loc"><span class="depo-verif">✓ Verificado</span> · Rio de Janeiro/RJ</div>
+        </div>
+        <div class="depo-stars">★★★★★</div>
+        <p>"Minha cliente mostra a foto e eu <strong>aponto a cor exata no catálogo</strong>. A gente fecha a formulação juntas e o resultado sai igualzinho. Reduziu muito meu retrabalho."</p>
+      </div>
+
+      <div class="depo-card reveal delay-2">
+        <div class="depo-avatar"><img src="assets/depoimentos/p9.jpg" alt="Foto de Rafael Lima" loading="lazy" /></div>
+        <div class="depo-meta">
+          <b>Rafael Lima</b>
+          <div class="loc"><span class="depo-verif">✓ Verificado</span> · Curitiba/PR</div>
+        </div>
+        <div class="depo-stars">★★★★★</div>
+        <p>"Comprei meio desconfiado, mas é <strong>muito completo e bem organizado</strong>. Cada cor com a fórmula sugerida e a indicação de pele. Hoje não atendo sem ele aberto no tablet."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. OFERTA ===== -->
+<section class="offer" id="comprar">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Acesso ao catálogo</span>
+      <h2>Escolha como quer receber as 100 cores</h2>
+      <p>Acesso digital imediato. Consulte no celular, tablet ou impresso.</p>
+    </div>
+
+    <div class="offer-grid">
+      <!-- BÁSICO (âncora) -->
+      <div class="plan basic reveal">
+        <h3>Catálogo Essencial</h3>
+        <p class="psub">Só o catálogo, sem os extras</p>
+        <div class="price">
+          <div class="now"><small>R$</small>22<small>,90</small></div>
+        </div>
+        <ul>
+          <li class="yes"><span class="ic">✓</span> As 100 cores com referência visual</li>
+          <li class="yes"><span class="ic">✓</span> Ficha de base e reflexo</li>
+          <li class="no"><span class="ic">✕</span> Tabela de Fundo de Clareamento</li>
+          <li class="no"><span class="ic">✕</span> Kit de Fidelização para Salões</li>
+          <li class="no"><span class="ic">✕</span> Tabela de Neutralização de Cores</li>
+        </ul>
+        <button class="btn-ghost" id="abrirDownsell">Quero só o básico</button>
+      </div>
+
+      <!-- VIP (destaque) -->
+      <div class="plan vip reveal delay-1">
+        <span class="plan-tag">⭐ O mais escolhido</span>
+        <h3>Catálogo Completo + Bônus</h3>
+        <p class="psub">A experiência premium completa</p>
+        <div class="vip-pack">
+          <img src="assets/hero-mockup.png" alt="Catálogo das 100 Cores Mais Pedidas — notebook, celular, livro e páginas" loading="lazy" />
+        </div>
+        <div class="price">
+          <div class="from">De <s>R$ 137</s> por apenas</div>
+          <div class="now vip-now"><small>R$</small>32<small>,90</small></div>
+        </div>
+        <ul>
+          <li class="yes"><span class="ic">✓</span> As <b>100 cores</b> com ficha técnica completa</li>
+          <li class="yes"><span class="ic">✓</span> Base, reflexo, fundo e indicação de cada tom</li>
+          <li class="yes"><span class="ic">✓</span> Bônus 1 — Tabela Profissional de Fundo de Clareamento</li>
+          <li class="yes"><span class="ic">✓</span> Bônus 2 — Kit de Fidelização para Salões</li>
+          <li class="yes"><span class="ic">✓</span> Bônus 3 — Tabela de Neutralização de Cores</li>
+          <li class="yes"><span class="ic">✓</span> Acesso imediato e atualizações</li>
+        </ul>
+        <a href="https://pay.cakto.com.br/to3cwzi_945982" class="btn-vip">Quero o catálogo completo ➔</a>
+        <p class="offer-secure">🔒 <b>Compra segura</b> · Garantia de 7 dias · Acesso imediato</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 9. GARANTIA ===== -->
+<section class="guarantee">
+  <div class="narrow reveal">
+    <div class="seal">
+      <div>
+        <div class="d">7</div>
+        <div class="t">Dias de Garantia</div>
+      </div>
+    </div>
+    <div>
+      <h2>Risco zero pra você</h2>
+      <p>Pode acessar o catálogo completo com calma. Se em <strong>7 dias</strong> você sentir que não é pra você, é só me chamar que eu <strong>devolvo 100% do seu dinheiro</strong> — sem burocracia e sem perguntas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. FAQ ===== -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Tirando dúvidas</span>
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>É um curso de coloração? <span class="plus">+</span></summary>
+        <div class="ans">Não. É um catálogo de referência profissional — uma ferramenta de consulta pra você usar no dia a dia, não uma aula pra iniciante.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Como recebo o material? <span class="plus">+</span></summary>
+        <div class="ans">É 100% digital. Assim que a compra é confirmada, você recebe o acesso imediato pra consultar no celular, tablet ou imprimir. Fica com você pra sempre.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>As fichas trazem fórmula pronta? <span class="plus">+</span></summary>
+        <div class="ans">Cada cor traz base, reflexo, fundo de clareamento e indicação de aplicação pra apoiar a sua formulação. A decisão técnica final é sempre sua, profissional.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Serve pra qualquer marca de tinta? <span class="plus">+</span></summary>
+        <div class="ans">Sim. A referência é por base e reflexo (numeração universal), então você adapta pra linha que já usa no seu salão.</div>
+      </details>
+      <details class="faq-item reveal">
+        <summary>E se eu não gostar? <span class="plus">+</span></summary>
+        <div class="ans">Você tem 7 dias de garantia total. Se não for o que esperava, devolvemos todo o seu dinheiro. Pode testar tranquila.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. CTA FINAL ===== -->
+<section class="final-cta">
+  <div class="container reveal">
+    <span class="urgency"><span class="pulse"></span> Oferta de lançamento por tempo limitado</span>
+    <h2>Eleve a sua consultoria de cor com as <span class="gold">100 cores</span> mais pedidas</h2>
+    <a href="#comprar" class="btn">Quero o catálogo completo ➔</a>
+    <span class="cta-note">🔒 Acesso imediato · <b>Garantia de 7 dias</b></span>
+  </div>
+</section>
+
+<!-- ===== 12. FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="logo"><b>100</b> Cores de Cabelo</div>
+    <p class="disclaimer">Este é um material de referência profissional destinado a cabeleireiros e coloristas. As informações técnicas servem de apoio à consultoria e à formulação, não substituindo o julgamento profissional, o teste de mecha e as recomendações do fabricante de cada produto. Resultados de coloração variam conforme histórico, porosidade e estado do fio.</p>
+    <p class="copy">© 2026 100 Cores de Cabelo. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- ===== MODAL DOWNSELL ===== -->
+<div class="downsell-overlay" id="downsellOverlay" role="dialog" aria-modal="true" aria-label="Oferta especial">
+  <div class="downsell-modal">
+    <button class="downsell-close" id="downsellClose" aria-label="Fechar">×</button>
+    <div class="dm-tag">Espera! Antes de levar só o básico…</div>
+    <h3>Leve o catálogo completo + os 3 bônus</h3>
+    <div class="dm-pack"><img src="assets/hero-mockup.png" alt="Catálogo das 100 Cores Mais Pedidas — notebook, celular, livro e páginas" loading="lazy" /></div>
+    <p>Por ser sua primeira vez, eu seguro o preço da edição completa com todos os bônus só pra você agora:</p>
+    <div class="dm-price"><s>R$ 32,90</s> R$ 27,90</div>
+    <a href="https://pay.cakto.com.br/3bpkrn4" class="btn-vip">Sim! Quero o completo por R$ 27,90 ➔</a>
+    <a href="https://pay.cakto.com.br/cdgykp4" class="downsell-refuse" id="downsellRefuse">Não, prefiro só o catálogo essencial por R$ 22,90</a>
+  </div>
+</div>
+
+<script type="module">
+/* ============ SCROLL REVEAL ============ */
+(function(){
+  const els = document.querySelectorAll('.reveal');
+  if(!els.length) return;
+  if(!('IntersectionObserver' in window)){
+    els.forEach(e=>e.classList.add('in'));
+    return;
+  }
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  els.forEach(e=>io.observe(e));
+})();
+
+/* ============ 4. MODAL DOWNSELL ============ */
+(function(){
+  const trigger = document.getElementById('abrirDownsell');
+  const overlay = document.getElementById('downsellOverlay');
+  if(!trigger || !overlay) return;
+  const close = document.getElementById('downsellClose');
+
+  const open = (e)=>{ e && e.preventDefault(); overlay.classList.add('open'); };
+  const hide = ()=> overlay.classList.remove('open');
+
+  trigger.addEventListener('click', open);
+  close && close.addEventListener('click', hide);
+  overlay.addEventListener('click', (e)=>{ if(e.target===overlay) hide(); });
+  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') hide(); });
+})();
+</script>
+</body>
+</html>
